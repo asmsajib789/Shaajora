@@ -55,6 +55,30 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 @media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.trust{grid-template-columns:repeat(4,1fr)}.hero{padding:72px 0 56px}}
 .strip{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:14px 0 6px;font-size:.85rem;color:var(--muted)}.strip .eyebrow{margin:0;font-weight:600}
 .sec-h{margin:12px 0 16px}
+.pager{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0 0}.pager button{min-width:42px;min-height:42px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:600;color:var(--text);cursor:pointer}.pager button.on{background:linear-gradient(135deg,var(--gold2),var(--gold));border-color:transparent;color:#1a1306}.pager button:disabled{opacity:.4;cursor:default}
+
+.ask{margin:48px 0 28px;border-radius:26px;padding:30px 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#3a2a10,#7a5a1c)}
+.ask h3{margin:0 0 6px;font-size:1.4rem}.ask p{margin:0 0 18px;opacity:.85;font-size:.95rem}
+.ask-b{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.callb{background:#22b36b;color:#fff;gap:8px}.waw{background:#fff;color:#3a2a10;gap:8px}
+.foot{background:linear-gradient(180deg,#2a1d0c,#120e08);color:#f4ede0;border-radius:36px 36px 0 0;padding:34px 16px 100px;text-align:center;border-top:0}
+.flogo{display:inline-block;background:#fff;color:#17140f;font-size:1.7rem;font-weight:700;padding:14px 30px;border-radius:22px}
+.flogo b{color:var(--gold)}
+.tag{margin:16px 0 22px;font-size:1rem}.tag b{color:var(--gold2)}
+.fb{max-width:560px;margin:0 auto 22px;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:26px;padding:14px}
+.fbi{flex:none;width:46px;height:46px;border-radius:12px;background:#1877f2;color:#fff;font:700 1.9rem/46px Arial,sans-serif;text-align:center}
+.fbt{flex:1;min-width:0;display:flex;flex-direction:column;font-size:.8rem;opacity:.9}.fbt b{font-size:.95rem}
+.fbb{flex:none;background:#ffcb3d;color:#2a1d0c;text-decoration:none;font-weight:700;font-size:.85rem;padding:12px 16px;border-radius:999px}
+.links{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.links button{font:inherit;font-size:.9rem;color:#f4ede0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:9px 18px;min-height:42px;cursor:pointer}
+.copy{border-top:1px solid rgba(255,255,255,.15);padding-top:16px;font-size:.82rem;opacity:.7}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(20,14,6,.55);display:flex;align-items:flex-end;justify-content:center}
+.mbox{background:#fff;color:var(--text);width:100%;max-width:560px;max-height:85vh;overflow:auto;border-radius:24px 24px 0 0;padding:20px 18px calc(28px + env(safe-area-inset-bottom,0px))}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.mhead h3{margin:0;font-size:1.2rem}
+.mx{font:inherit;border:1px solid var(--line);background:#fff;border-radius:999px;min-height:40px;padding:0 14px;cursor:pointer}
+.mbox p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+@media(min-width:700px){.modal{align-items:center}.mbox{border-radius:24px}}
 </style>
 </head>
 <body>
@@ -65,7 +89,8 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 <div class="sec-h"><h2 class="serif">আমাদের পণ্য</h2></div>
 <div class="grid" id="grid">
 <!-- ===== পণ্য যোগ করতে: একটা কার্ড (<div class="card"> থেকে </div> পর্যন্ত) কপি করে নিচে পেস্ট করুন। বাদ দিতে: পুরো কার্ড ডিলিট করুন। =====
-     data-price = ডিসকাউন্টের পরের দাম | img src = ছবির ফাইলের নাম | আগের দাম ও ছাড়ের ব্যাজ নিজে হিসাব হবে -->
+     data-price = ডিসকাউন্টের পরের দাম | img src = ছবির ফাইলের নাম | আগের দাম ও ছাড়ের ব্যাজ নিজে হিসাব হবে
+     প্রতি পেজে কয়টা পণ্য দেখাবে: নিচের স্ক্রিপ্টে PER_PAGE | ৮টার বেশি হলে নিজে নিজে পেজ 1/2/3 আসবে -->
 
 <!-- পণ্য 1 -->
 <div class="card" data-price="1990">
@@ -108,14 +133,14 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
   <div class="off"></div>
   <div class="pic"><img src="power-bank.jpg" alt="পাওয়ার ব্যাংক 20000mAh"></div>
   <div class="info">
-    <div class="name">Interior Deluxe 2000W Electric Fan Heater </div>
+    <div class="name">Interior Deluxe 2000W Electric Fan Heater</div>
     <div class="desc">বড় ক্যাপাসিটি, একাধিকবার ফোন চার্জ</div>
     <div class="price"></div>
     <a class="btn gold order" href="#">অর্ডার করুন</a>
   </div>
 </div>
 
-     <!-- পণ্য 5 -->
+<!-- পণ্য 5 -->
 <div class="card" data-price="1990">
   <div class="off"></div>
   <div class="pic"><img src="wash.jpg" alt="মিনি ওয়াশিং মেশিন"></div>
@@ -128,6 +153,7 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 </div>
 
 </div>
+<div class="pager" id="pager"></div>
 </section>
 <section class="trust" style="margin-top:44px">
 <div><b>সারা বাংলাদেশে</b>ডেলিভারি</div><div><b>WhatsApp</b>এ সহজ অর্ডার</div>
@@ -138,8 +164,21 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 <div class="step"><span class="serif">০২</span><h3>WhatsApp-এ কনফার্ম</h3><p>নাম, ঠিকানা ও ফোন নম্বর পাঠান।</p></div>
 <div class="step"><span class="serif">০৩</span><h3>দরজায় ডেলিভারি</h3><p>পণ্য হাতে পেয়ে পেমেন্ট করুন।</p></div>
 </section>
+<section class="ask">
+<h3 class="serif">আরও কিছু জানতে চান?</h3>
+<p>কল বা মেসেজ দিন — আমরা সাহায্য করব</p>
+<div class="ask-b"><a class="btn callb" id="callBtn" href="#">📞 <span id="callNum"></span></a><a class="btn waw" id="waBtn" href="#">💬 WhatsApp</a></div>
+</section>
 </main>
-<footer>© <span id="year"></span> <span id="foot"></span> · WhatsApp: <span id="phone"></span></footer>
+<footer class="foot">
+<div class="flogo serif" id="flogo"></div>
+<p class="tag">সেরা পণ্য, সেরা দামে — <b>আপনার প্রতিদিনের সঙ্গী</b></p>
+<div class="fb"><div class="fbi">f</div><div class="fbt"><b>আমাদের ফলো করুন</b><span>নতুন অফার ও আপডেট সবার আগে পান</span></div><a class="fbb" id="fbBtn" href="#" target="_blank" rel="noopener">Facebook →</a></div>
+<div class="links">
+<button data-page="about">About</button><button data-page="contact">Contact</button><button data-page="returns">Returns</button><button data-page="privacy">Privacy</button><button data-page="terms">Terms</button>
+</div>
+<div class="copy">© <span id="year"></span> <span id="foot"></span>. সর্বস্বত্ব সংরক্ষিত।<br>WhatsApp: <span id="phone"></span></div>
+</footer>
 <a class="btn float" id="floatWa" href="#">💬 অর্ডার করুন</a>
 
 <script>
@@ -147,6 +186,8 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 var SITE="Shaajora";
 var WHATSAPP="8801713464592";   // দেশ কোড সহ, + ছাড়া
 var DISCOUNT=20;                // সব পণ্যের ডিসকাউন্ট (%)
+var FACEBOOK="https://www.facebook.com/";   // আপনার Facebook পেজের লিংক বসান
+var PER_PAGE=8;                 // প্রতি পেজে কয়টা পণ্য
 /* ================================== */
 
 var PH='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16l18-9 18 9v18l-18 9-18-9z"/><path d="M6 16l18 9 18-9M24 25v18"/></svg>';
@@ -173,6 +214,71 @@ document.querySelectorAll(".card").forEach(function(c){
   function ph(){var p=c.querySelector(".pic"); p.innerHTML=PH}
   if(!im||!im.getAttribute("src")){ph()}else{im.onerror=ph}
 });
+
+/* পেজিনেশন: PER_PAGE এর বেশি পণ্য হলে পেজ 1/2/3 আসবে */
+var cards=[].slice.call(document.querySelectorAll(".card")), pager=document.getElementById("pager");
+function mk(txt,fn,on,dis){var b=document.createElement("button");b.textContent=txt;if(on)b.className="on";if(dis)b.disabled=true;b.onclick=fn;return b}
+function show(p,scroll){
+  var pages=Math.max(1,Math.ceil(cards.length/PER_PAGE)); p=Math.min(Math.max(1,p),pages);
+  cards.forEach(function(c,i){c.style.display=(i>=(p-1)*PER_PAGE&&i<p*PER_PAGE)?"":"none"});
+  pager.textContent="";
+  if(pages>1){
+    pager.appendChild(mk("‹",function(){show(p-1,true)},false,p===1));
+    for(var k=1;k<=pages;k++)(function(k){pager.appendChild(mk(bn(k),function(){show(k,true)},k===p))})(k);
+    pager.appendChild(mk("›",function(){show(p+1,true)},false,p===pages));
+  }
+  if(scroll)document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+show(1,false);
+
+/* ===== ফুটার: নম্বর, ফেসবুক ও পেজ লিংক ===== */
+var localNum="0"+WHATSAPP.slice(3);
+document.getElementById("callNum").textContent=localNum;
+document.getElementById("callBtn").href="tel:+"+WHATSAPP;
+document.getElementById("waBtn").href=g;
+document.getElementById("fbBtn").href=FACEBOOK;
+var fl=document.getElementById("flogo"); fl.textContent=SITE; var fd=document.createElement("b"); fd.textContent="."; fl.appendChild(fd);
+
+/* About / Contact / Returns / Privacy / Terms-এর লেখা এখানে বদলান */
+var PAGES={
+ about:{t:"আমাদের সম্পর্কে",p:[
+  SITE+" একটি অনলাইন শপ, যেখানে আপনি প্রতিদিনের দরকারি গ্যাজেট ও এসেনশিয়ালস পাবেন সাশ্রয়ী দামে।",
+  "আমরা বাছাই করা পণ্য দিই, আর অর্ডার হয় সরাসরি WhatsApp-এ, যাতে আপনি সহজে প্রশ্ন করতে পারেন।",
+  "সারা বাংলাদেশে ডেলিভারি দিই এবং ক্যাশ অন ডেলিভারির সুবিধা আছে।"]},
+ contact:{t:"যোগাযোগ",p:[
+  "ফোন / WhatsApp: "+localNum,
+  "পণ্য, দাম বা ডেলিভারি নিয়ে যেকোনো প্রশ্নে কল বা WhatsApp-এ মেসেজ দিন।",
+  "Facebook পেজেও আমাদের মেসেজ করতে পারেন।"]},
+ returns:{t:"রিটার্ন ও রিফান্ড",p:[
+  "ডেলিভারির সময় পণ্য দেখে বুঝে নিন।",
+  "ভুল পণ্য, ত্রুটিপূর্ণ বা ক্ষতিগ্রস্ত পণ্য এলে ২৪ ঘণ্টার মধ্যে ছবি সহ WhatsApp-এ জানান।",
+  "যাচাইয়ের পর পণ্য পরিবর্তন বা টাকা ফেরতের ব্যবস্থা করা হবে।",
+  "ব্যবহার করা বা নিজে নষ্ট করা পণ্য ফেরত নেওয়া হয় না।"]},
+ privacy:{t:"প্রাইভেসি পলিসি",p:[
+  "অর্ডারের জন্য আপনার নাম, ফোন নম্বর ও ঠিকানা নিই। শুধু ডেলিভারি ও অর্ডার কনফার্মের কাজে ব্যবহার করি।",
+  "আপনার তথ্য ডেলিভারি পার্টনার ছাড়া অন্য কারও কাছে বিক্রি বা শেয়ার করি না।",
+  "তথ্য মুছে ফেলতে চাইলে WhatsApp-এ জানান।"]},
+ terms:{t:"শর্তাবলী",p:[
+  "ওয়েবসাইটে দেওয়া দাম ও অফার যেকোনো সময় বদলাতে পারে। অর্ডার কনফার্মের সময়ের দামই চূড়ান্ত।",
+  "অর্ডার WhatsApp-এ কনফার্ম হলে তবেই গ্রহণ করা হয়। স্টক শেষ হলে আগে জানানো হবে।",
+  "ডেলিভারির সময় ও চার্জ এলাকা অনুযায়ী আলাদা হতে পারে, অর্ডারের সময় জানিয়ে দেওয়া হবে।",
+  "ওয়েবসাইট ব্যবহার করলে আপনি এই শর্তে সম্মত হচ্ছেন।"]}
+};
+function closeM(){var m=document.getElementById("modal");if(m)m.remove()}
+function openPage(k){
+  closeM(); var d=PAGES[k]; if(!d)return;
+  var m=document.createElement("div"); m.className="modal"; m.id="modal";
+  var box=document.createElement("div"); box.className="mbox";
+  var h=document.createElement("div"); h.className="mhead";
+  var t=document.createElement("h3"); t.textContent=d.t;
+  var x=document.createElement("button"); x.className="mx"; x.textContent="✕ বন্ধ"; x.onclick=closeM;
+  h.append(t,x); box.appendChild(h);
+  d.p.forEach(function(tx){var p=document.createElement("p"); p.textContent=tx; box.appendChild(p)});
+  m.appendChild(box); m.onclick=function(e){if(e.target===m)closeM()};
+  document.body.appendChild(m);
+}
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeM()});
+document.querySelectorAll("[data-page]").forEach(function(b){b.onclick=function(){openPage(b.dataset.page)}});
 </script>
 </body>
 </html>
