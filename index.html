@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Shaajora – Premium Gadgets &amp; Essentials</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+<style>
+:root{--bg:#fff;--soft:#faf6ee;--card:#fff;--text:#17140f;--muted:#6f675a;--gold:#b8892f;--gold2:#e2b857;--line:#eee6d6;--wa:#1f9d55;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.serif{font-family:"Playfair Display",Georgia,serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+.logo{font-size:1.4rem}.logo b{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:inherit;font-weight:600;font-size:.95rem;padding:12px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;min-height:44px}
+.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1306}
+.line{border-color:var(--line);color:var(--text);background:#fff}
+.sm{padding:8px 16px;min-height:38px;font-size:.85rem}
+.hero{position:relative;text-align:center;padding:48px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:-140px;width:560px;height:560px;transform:translateX(-50%);background:radial-gradient(circle,rgba(226,184,87,.28),transparent 65%);pointer-events:none}
+.eyebrow{position:relative;display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--gold);border:1px solid var(--line);background:var(--soft);padding:5px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{position:relative;margin:0 auto 14px;max-width:720px;font-size:clamp(1.7rem,7vw,3.2rem);line-height:1.3}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{position:relative;color:var(--muted);max-width:500px;margin:0 auto 24px}
+.cta{position:relative;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-radius:16px;background:var(--soft);margin-bottom:44px;overflow:hidden}
+.trust div{padding:14px 8px;text-align:center;font-size:.82rem;color:var(--muted);border:1px solid var(--line);margin:-.5px}
+.trust b{display:block;color:var(--text);font-size:.92rem}
+.sec-h{text-align:center;margin-bottom:22px}
+.sec-h h2{margin:0;font-size:clamp(1.4rem,5vw,2rem)}
+.sec-h small{color:var(--gold);letter-spacing:3px;font-size:.72rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{aspect-ratio:1/1;background:var(--soft);display:flex;align-items:center;justify-content:center;color:#d9c9a6}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic svg{width:56px;height:56px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.off{position:absolute;top:10px;right:10px;background:#17140f;color:#fff;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.info{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.name{font-weight:600;font-size:.98rem;line-height:1.35}
+.desc{color:var(--muted);font-size:.82rem;flex:1}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:6px 0 8px}
+.price b{font-size:1.25rem;color:var(--gold)}.price s{color:var(--muted);font-size:.85rem}
+.card .btn{width:100%;padding:10px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:48px 0}
+.step{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--soft)}
+.step span{font-size:2rem;color:var(--gold);line-height:1}
+.step h3{margin:8px 0 2px;font-size:1rem}.step p{margin:0;color:var(--muted);font-size:.88rem}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:22px 0 90px;font-size:.85rem}
+.float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:15;box-shadow:0 8px 20px -8px rgba(0,0,0,.3);background:var(--wa);color:#fff}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}.trust{grid-template-columns:repeat(4,1fr)}.hero{padding:72px 0 56px}}
+.strip{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:14px 0 6px;font-size:.85rem;color:var(--muted)}.strip .eyebrow{margin:0;font-weight:600}
+.sec-h{margin:12px 0 16px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo serif" id="logo"></div><a class="btn gold sm" id="topWa" href="#">WhatsApp</a></div></header>
+<main class="wrap">
+<div class="strip"><span class="eyebrow" id="eyebrow"></span><span>সারা বাংলাদেশে ডেলিভারি · ক্যাশ অন ডেলিভারি</span></div>
+<section id="products">
+<div class="sec-h"><h2 class="serif">আমাদের পণ্য</h2></div>
+<div class="grid" id="grid">
+<!-- ===== পণ্য যোগ করতে: একটা কার্ড (<div class="card"> থেকে </div> পর্যন্ত) কপি করে নিচে পেস্ট করুন। বাদ দিতে: পুরো কার্ড ডিলিট করুন। =====
+     data-price = ডিসকাউন্টের পরের দাম | img src = ছবির ফাইলের নাম | আগের দাম ও ছাড়ের ব্যাজ নিজে হিসাব হবে -->
+
+<!-- পণ্য 1 -->
+<div class="card" data-price="1990">
+  <div class="off"></div>
+  <div class="pic"><img src="washing-machine.jpg" alt="মিনি ওয়াশিং মেশিন"></div>
+  <div class="info">
+    <div class="name">মিনি ওয়াশিং মেশিন</div>
+    <div class="desc">ছোট কাপড় ও ব্যক্তিগত ব্যবহারের জন্য কমপ্যাক্ট মেশিন</div>
+    <div class="price"></div>
+    <a class="btn gold order" href="#">অর্ডার করুন</a>
+  </div>
+</div>
+
+<!-- পণ্য 2 -->
+<div class="card" data-price="990">
+  <div class="off"></div>
+  <div class="pic"><img src="school-bag.jpg" alt="স্কুল ব্যাগ"></div>
+  <div class="info">
+    <div class="name">স্কুল ব্যাগ</div>
+    <div class="desc">হালকা, মজবুত ও আরামদায়ক স্কুল ব্যাগ</div>
+    <div class="price"></div>
+    <a class="btn gold order" href="#">অর্ডার করুন</a>
+  </div>
+</div>
+
+<!-- পণ্য 3 -->
+<div class="card" data-price="990">
+  <div class="off"></div>
+  <div class="pic"><img src="jbl-go-ultra.jpg" alt="JBL GO Ultra"></div>
+  <div class="info">
+    <div class="name">JBL GO Ultra</div>
+    <div class="desc">ছোট সাইজ, জোরালো সাউন্ড ব্লুটুথ স্পিকার</div>
+    <div class="price"></div>
+    <a class="btn gold order" href="#">অর্ডার করুন</a>
+  </div>
+</div>
+
+<!-- পণ্য 4 -->
+<div class="card" data-price="1990">
+  <div class="off"></div>
+  <div class="pic"><img src="power-bank.jpg" alt="পাওয়ার ব্যাংক 20000mAh"></div>
+  <div class="info">
+    <div class="name">পাওয়ার ব্যাংক 20000mAh</div>
+    <div class="desc">বড় ক্যাপাসিটি, একাধিকবার ফোন চার্জ</div>
+    <div class="price"></div>
+    <a class="btn gold order" href="#">অর্ডার করুন</a>
+  </div>
+</div>
+
+</div>
+</section>
+<section class="trust" style="margin-top:44px">
+<div><b>সারা বাংলাদেশে</b>ডেলিভারি</div><div><b>WhatsApp</b>এ সহজ অর্ডার</div>
+<div><b>ক্যাশ অন ডেলিভারি</b>হাতে পেয়ে পেমেন্ট</div><div><b id="trustOff"></b>সীমিত সময়ের অফার</div>
+</section>
+<section class="steps">
+<div class="step"><span class="serif">০১</span><h3>পণ্য বাছাই করুন</h3><p>পছন্দের পণ্যের নিচে “অর্ডার করুন” চাপুন।</p></div>
+<div class="step"><span class="serif">০২</span><h3>WhatsApp-এ কনফার্ম</h3><p>নাম, ঠিকানা ও ফোন নম্বর পাঠান।</p></div>
+<div class="step"><span class="serif">০৩</span><h3>দরজায় ডেলিভারি</h3><p>পণ্য হাতে পেয়ে পেমেন্ট করুন।</p></div>
+</section>
+</main>
+<footer>© <span id="year"></span> <span id="foot"></span> · WhatsApp: <span id="phone"></span></footer>
+<a class="btn float" id="floatWa" href="#">💬 অর্ডার করুন</a>
+
+<script>
+/* ===== এখানে পরিবর্তন করুন ===== */
+var SITE="Shaajora";
+var WHATSAPP="8801713464592";   // দেশ কোড সহ, + ছাড়া
+var DISCOUNT=20;                // সব পণ্যের ডিসকাউন্ট (%)
+/* ================================== */
+
+var PH='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16l18-9 18 9v18l-18 9-18-9z"/><path d="M6 16l18 9 18-9M24 25v18"/></svg>';
+function bn(n){try{return Number(n).toLocaleString("bn-BD")}catch(e){return String(n)}}
+function wa(m){return "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m)}
+function T(id,x){document.getElementById(id).textContent=x}
+
+var lg=document.getElementById("logo"); lg.textContent=SITE;
+var dot=document.createElement("b"); dot.textContent="."; lg.appendChild(dot);
+T("eyebrow","সব পণ্যে "+bn(DISCOUNT)+"% ছাড়"); T("trustOff",bn(DISCOUNT)+"% ছাড়");
+T("foot",SITE); T("phone","+"+WHATSAPP); T("year",new Date().getFullYear());
+var g=wa("আসসালামু আলাইকুম, "+SITE+" থেকে অর্ডার করতে চাই।");
+["topWa","floatWa"].forEach(function(i){document.getElementById(i).href=g});
+
+document.querySelectorAll(".card").forEach(function(c){
+  var price=Number(c.dataset.price)||0, old=Math.round(price/(1-DISCOUNT/100));
+  var name=c.querySelector(".name").textContent;
+  var pr=c.querySelector(".price");
+  pr.innerHTML=""; var b=document.createElement("b"); b.textContent="৳"+bn(price); pr.appendChild(b);
+  if(DISCOUNT>0){var s=document.createElement("s"); s.textContent="৳"+bn(old); pr.appendChild(s);
+    c.querySelector(".off").textContent="−"+bn(DISCOUNT)+"%"}else{c.querySelector(".off").remove()}
+  c.querySelector(".order").href=wa('আসসালামু আলাইকুম, আমি "'+name+'" (৳'+price+') অর্ডার করতে চাই।');
+  var im=c.querySelector(".pic img");
+  function ph(){var p=c.querySelector(".pic"); p.innerHTML=PH}
+  if(!im||!im.getAttribute("src")){ph()}else{im.onerror=ph}
+});
+</script>
+</body>
+</html>
